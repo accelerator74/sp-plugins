@@ -61,7 +61,7 @@ void Event_PlayerTeam(Event event, const char[] name, bool dontBroadcast)
 {
 	int client = GetClientOfUserId(event.GetInt("userid"));
 	
-	playerData[client].position = NULL_VECTOR;
+	playerData[client].position = {0.0, 0.0, 0.0};
 	playerData[client].angles[0] = playerData[client].angles[1] = 0.0;
 	playerData[client].specTime = 0;
 	playerData[client].afkTime = 0;
